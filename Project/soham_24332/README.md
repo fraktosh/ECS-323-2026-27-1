@@ -4,8 +4,6 @@ Angle control of a tendon-driven soft finger using an ESP32-C3, an MPU6050 and a
 A small neural network runs on the ESP32 and gives the first servo move, then a feedback trim
 corrects the remaining error using the angle measured by the MPU6050.
 
-**Student Name:** Soham Saha\
-**Roll No.:** 24332\
 **Course:** ECS323 (Control Systems), Group 8\
 **Group:** Anshuman Anand Jha, Soham Saha, Mahab Mahfooz, Kimmi Rishi, Vishwajna
 
