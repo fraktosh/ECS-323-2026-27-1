@@ -73,35 +73,3 @@ RViz2 can be used to visualise:
 
 The merged map is published on the /merged_map topic.
 
-## 7. Exploration Coverage Experiment
-
-A three-robot exploration experiment was conducted in the Gazebo House environment.
-
-The merged occupancy grid contained 600 x 600 cells with a resolution of 0.05 m per cell.
-
-Coverage was calculated as:
-
-Coverage (%) = ((Free cells + Occupied cells) / Total grid cells) x 100
-
-Recorded results:
-
-| Elapsed time | Free cells | Occupied cells | Unknown cells | Coverage |
-|---|---:|---:|---:|---:|
-| Initial | 4,874 | 488 | 354,638 | 1.49% |
-| 3 minutes | 13,686 | 1,075 | 345,239 | 4.10% |
-| 6 minutes | 14,423 | 1,156 | 344,421 | 4.33% |
-| 10 minutes | 22,501 | 3,284 | 334,215 | 7.16% |
-
-Coverage increased from 1.49% to 7.16% during the ten-minute experiment.
-
-The estimated explored area increased from 13.41 m2 to 64.46 m2.
-
-**Measurement note:** These percentages use the complete 600 x 600 occupancy grid, including regions outside the accessible house environment. They do not represent the percentage of accessible house area explored.
-
-## 8. Known Limitations
-
-- Robot movement was not uniform throughout the experiment.
-- Some robots experienced periods of limited movement or stopped progressing towards exploration goals.
-- Exploration coverage was still increasing at the end of the ten-minute experiment.
-- Coverage was calculated against the complete occupancy-grid dimensions rather than the accessible floor area.
-
