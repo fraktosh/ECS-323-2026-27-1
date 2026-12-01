@@ -105,6 +105,3 @@ The estimated explored area increased from 13.41 m2 to 64.46 m2.
 - Exploration coverage was still increasing at the end of the ten-minute experiment.
 - Coverage was calculated against the complete occupancy-grid dimensions rather than the accessible floor area.
 
-## 9. Project Report
-
-The detailed project report and final experimental results will be added in a subsequent submission update.
