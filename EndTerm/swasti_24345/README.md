@@ -9,8 +9,9 @@ This project attempts to understand the function and applications of Sliding Mod
 ### Chattering
 An ideal SMC, the control law uses a switching function, -n*sign(s), for example. This is used to force trajectories on s=0 in finite time. Chattering arises due to 
 1. Discontinuous switching with high gain for robustness
-2. Non- idealities causing late reversal. (actuator lag, sensor noise etc.)
-3. Chattering is not desirable because it causes actuator wear, undesirable vibrations and excessive heat loss.
+2. Disturbances causing late reversal. (actuator lag, sensor noise etc.)
+
+Chattering is not desirable because it causes actuator wear, undesirable vibrations and excessive heat loss.
 ### Solutions
 There are several solutions to mitigate chattering. We have implemented two of these in our project.
 1. Boundary layer SMC
@@ -19,8 +20,10 @@ There are several solutions to mitigate chattering. We have implemented two of t
 ```
 swasti_24345/
 ├──README.md
-└──
+├──control_manip.m
+└──Project Report.pdf
 ```
 ## How to run
-**Requirements:** MATLAB (R2023b or later; Simulink)
-Open the folder in MATLAB and run `main.m`
+**Requirements:** MATLAB (R2023b or later)
+<br>
+Open the folder in MATLAB and run `control_manip.m`
