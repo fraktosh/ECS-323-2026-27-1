@@ -1,0 +1,14 @@
+### imu_filter.yaml — imu_filter_madgwick config
+# Subscribes: /imu/data_raw (sensor_msgs/Imu, from your MPU6050 driver)
+# Publishes:  /imu/data     (sensor_msgs/Imu, with orientation filled in)
+
+imu_filter_madgwick:
+  ros__parameters:
+    use_mag: false              # MPU6050 (GY-521) has no magnetometer — set false
+    publish_tf: false           # let robot_localization own the TF tree, not this node
+    world_frame: enu
+    gain: 0.1                   # higher = trusts accel more, lower = trusts gyro more
+    zeta: 0.0
+    fixed_frame: odom
+    orientation_stddev: 0.05    # tune based on how noisy your yaw looks in rqt_plot
+    remove_gravity_vector: true
